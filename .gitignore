@@ -1,0 +1,11 @@
+node_modules/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.sqlite
+data/*.sqlite3
+.chrome-profile/
+artifacts/
+*.log
+.DS_Store
+Thumbs.db
